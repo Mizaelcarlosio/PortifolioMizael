@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contato | Mizael</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="container nav-wrap">
+
+            <a class="logo" href="Index.html">
+                MIZAEL <span>CARLOS</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                aria-label="Abrir menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav>
+                <a href="Index.html" data-page="Index.html">Início</a>
+
+                <a href="sobre.html" data-page="sobre.html">Sobre mim</a>
+
+                <a href="projetos.html" data-page="projetos.html">Estudos</a>
+
+                <a href="contato.html" data-page="contato.html" class="nav-cta">
+                    Contato ↗
+                </a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- APRESENTAÇÃO -->
+        <section class="page-hero">
+
+            <div class="container">
+
+                <div class="eyebrow">
+                    Entre em contato
+                </div>
+
+                <h1>
+                    VAMOS CONVERSAR<span class="accent">.</span>
+                </h1>
+
+                <p>
+                    Seja bem-vindo ao meu espaço de contato!
+                    Estou sempre aberto a conhecer novas ideias,
+                    compartilhar conhecimentos e conversar sobre
+                    tecnologia, informática e engenharia.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ÁREA DE CONTATO -->
+        <section class="section">
+
+            <div class="container form-layout">
+
+                <!-- INFORMAÇÕES -->
+                <div class="contact-info">
+
+                    <div class="eyebrow">
+                        Conecte-se comigo
+                    </div>
+
+                    <h2>
+                        VAMOS CRIAR
+                        <span class="accent">CONEXÕES.</span>
+                    </h2>
+
+                    <p>
+                        É muito importante você trocar alguma ideia, se estiver interessado na área a procura de alguma oportunidade de emprego ou estagio, fale comigo.
+                    </p>
+
+                    <div class="contact-line">
+                        <strong>01.</strong>
+                        Tecnologia e informática
+                    </div>
+
+                    <div class="contact-line">
+                        <strong>02.</strong>
+                        Engenharia elétrica
+                    </div>
+
+                    <div class="contact-line">
+                        <strong>03.</strong>
+                        Estudos e conhecimentos
+                    </div>
+
+                    <div class="highlight" style="margin-top:30px;">
+
+                        <h3>
+                            MEU OBJETIVO
+                        </h3>
+
+                        <p>
+                            Aprender muito mais doque eu ja sei, fazendo as pessoas se aproximarem mas na Área da elétrica e desenvolver uma empresa propria futuramente.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FORMULÁRIO -->
+                <div>
+
+                    <form id="contact-form">
+
+                        <div class="eyebrow">
+                            Envie uma mensagem
+                        </div>
+
+                        <h2 style="font-size:2.4rem; margin:15px 0 25px;">
+                            FALE COMIGO<span class="accent">.</span>
+                        </h2>
+
+                        <div class="form-row">
+
+                            <div>
+                                <label for="nome">
+                                    Seu nome
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="nome"
+                                    name="nome"
+                                    placeholder="Digite seu nome"
+                                    required>
+                            </div>
+
+                            <div>
+                                <label for="email">
+                                    Seu e-mail
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="exemplo@email.com"
+                                    required>
+                            </div>
+
+                        </div>
+
+
+                        <label for="assunto">
+                            Assunto
+                        </label>
+
+                        <select id="assunto" name="assunto" required>
+
+                            <option value="" disabled selected>
+                                Selecione um assunto
+                            </option>
+
+                            <option value="Engenharia elétrica">
+                                Engenharia elétrica
+                            </option>
+
+                            <option value="Tecnologia">
+                                Tecnologia e informática
+                            </option>
+
+                            <option value="Estudos">
+                                Estudos e aprendizagem
+                            </option>
+
+                            <option value="Outros">
+                                Outros assuntos
+                            </option>
+
+                        </select>
+
+
+                        <label for="mensagem">
+                            Sua mensagem
+                        </label>
+
+                        <textarea
+                            id="mensagem"
+                            name="mensagem"
+                            placeholder="Escreva sua mensagem aqui..."
+                            required></textarea>
+
+
+                        <button
+                            type="submit"
+                            class="btn btn-primary"
+                            style="width:100%; cursor:pointer;">
+
+                            ENVIAR MENSAGEM ↗
+
+                        </button>
+
+                        <p id="form-feedback"></p>
+
+                        <p class="form-note">
+                            Este formulário é demonstrativo e não
+                            envia mensagens para um servidor.
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DESTAQUE FINAL -->
+        <section class="callout">
+
+            <div class="container callout-inner">
+
+                <div>
+
+                    <h2>
+                        O FUTURO É CONSTRUÍDO COM CONHECIMENTO.
+                    </h2>
+
+                    <p>
+                        Estudando hoje, desenvolvendo habilidades
+                        e construindo meu caminho na engenharia.
+                    </p>
+
+                </div>
+
+                <a href="Index.html" class="btn">
+                    VOLTAR AO INÍCIO ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <div class="container footer-inner">
+
+            <p>
+                © 2026 Mizael. Todos os direitos reservados.
+            </p>
+
+            <p>
+                <span>TECNOLOGIA · ENERGIA · FUTURO</span>
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="main.js"></script>
+
+</body>
+</html>
